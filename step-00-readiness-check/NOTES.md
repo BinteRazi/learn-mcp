@@ -10,7 +10,7 @@
 
 || Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. | 1. Git and GitHub | Yes | Skipped, passed test  | |
+| 1. Git and GitHub | Yes | Skipped, passed test  | |
 | 2. The terminal | Yes | Skipped, passed test |
 | 3. Reading TypeScript | Not yet | |
 | 4. HTTP, JSON and APIs | Yes | Skipped, passed test |
