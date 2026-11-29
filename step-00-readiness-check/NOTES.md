@@ -8,7 +8,7 @@
 
 ## Readiness checks
 
-|| Check | Passed? | What I read |
+| Check | Passed? | What I read |
 | --- | --- | --- |
 | 1. Git and GitHub | Yes | Skipped, passed test  | |
 | 2. The terminal | Yes | Skipped, passed test |
